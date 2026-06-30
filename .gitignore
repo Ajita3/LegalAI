@@ -1,0 +1,23 @@
+# Virtual Environment
+.venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Chroma database
+chroma_db/
+
+# Embedded files
+embedded_chunks.json
+chunks.json
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
